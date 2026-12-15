@@ -1,0 +1,54 @@
+{
+  "qa_session": {
+    "document_id": "APP_2026_06_20_001",
+    "session_timestamp": "2026-06-20T12:30:00Z",
+    "total_questions": 3,
+    "questions_answered": [
+      {
+        "question_id": "Q001",
+        "question": "What is the total amount requested in this loan application?",
+        "answer": "$250,000",
+        "confidence": 0.95,
+        "evidence": [
+          {
+            "type": "text",
+            "page": 1,
+            "content": "Requested Loan Amount: $250,000",
+            "bbox": [50, 150, 400, 170]
+          }
+        ],
+        "timestamp": "2026-06-20T12:35:00Z"
+      },
+      {
+        "question_id": "Q002",
+        "question": "What is the applicant's current employment status?",
+        "answer": "Employed - Full Time",
+        "confidence": 0.92,
+        "evidence": [
+          {
+            "type": "checkbox",
+            "page": 2,
+            "content": "Employment Status: [X] Full Time [ ] Part Time [ ] Unemployed",
+            "bbox": [50, 200, 300, 220]
+          }
+        ],
+        "timestamp": "2026-06-20T12:36:00Z"
+      },
+      {
+        "question_id": "Q003",
+        "question": "What is the monthly household income?",
+        "answer": "$8,500",
+        "confidence": 0.88,
+        "evidence": [
+          {
+            "type": "table",
+            "page": 3,
+            "content": "Monthly Income Summary | Gross Income: $8,500",
+            "bbox": [50, 300, 500, 350]
+          }
+        ],
+        "timestamp": "2026-06-20T12:37:00Z"
+      }
+    ]
+  }
+}
